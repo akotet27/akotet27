@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Akotet Demise
 
-<!--
-**akotet27/akotet27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineering student at ALU Rwanda** · Python · FastAPI · React · Flutter · Aspiring AI/ML engineer
 
-Here are some ideas to get you started:
+Based in Kigali, Rwanda.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | Description |
+| --- | --- |
+| [Skillswap](https://github.com/akotet27/Skillswap) | Peer mentorship marketplace where users trade teaching time for credits |
+| [parliament-chatApp](https://github.com/akotet27/parliament-chatApp) | Student prototype of a team chat with admin approval, roles, and encrypted direct messages |
+| [NeuroRef](https://github.com/akotet27/Web-infrastructure-Summative) | Epilepsy medication reference using openFDA data |
+| [Digital Research Library](https://github.com/akotet27/Summative1-ALU-Digital-Research-Library) | Web app for browsing and managing research resources |
+| [Time Machine](https://github.com/akotet27/time-machine) | A project from my software engineering work |
+
+## Interests
+
+- Artificial intelligence and machine learning
+- Backend development
+- Full-stack web and mobile applications
